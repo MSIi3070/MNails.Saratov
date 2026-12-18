@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#D8F4FC">
+<meta name="robots" content="noindex, follow">
+<title>Страница не найдена — MNails.Saratov</title>
+<style>
+  :root{
+    --ice-1:#D8F4FC;--ice-2:#C5EEF8;--lav-1:#D7C4F5;--lav-2:#B59CE3;--ink:#1a1a1a;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%}
+  body{
+    font-family:"Bolt Serif","Bolt",Georgia,serif;color:var(--ink);
+    background:
+      radial-gradient(circle at 15% 10%, var(--lav-1) 0%, transparent 55%),
+      radial-gradient(circle at 85% 20%, var(--ice-1) 0%, transparent 50%),
+      radial-gradient(circle at 50% 90%, var(--lav-2) 0%, transparent 60%),
+      linear-gradient(160deg,var(--ice-1) 0%,var(--ice-2) 45%,var(--lav-1) 100%);
+    background-attachment:fixed;
+    line-height:1.6;overflow-x:hidden;
+    display:flex;flex-direction:column;align-items:center;justify-content:center;
+    min-height:100%;text-align:center;padding:2rem 20px;
+    position:relative;
+  }
+  .sparkle{position:fixed;color:rgba(255,255,255,.9);pointer-events:none;z-index:0;user-select:none}
+  .wrap{position:relative;z-index:1;max-width:640px;width:100%}
+  .logo{
+    width:84px;height:84px;border-radius:50%;object-fit:cover;
+    border:3px solid var(--ink);margin:0 auto 1.4rem;display:block;
+  }
+  .brand{
+    font-family:"Monotype Corsiva","Segoe Script","Brush Script MT",cursive;
+    font-weight:bold;font-style:italic;font-size:clamp(1.5rem,4vw,2.1rem);
+  }
+  .code{
+    font-size:clamp(5rem,16vw,9rem);line-height:1;font-weight:bold;
+    margin:1rem 0 .6rem;letter-spacing:2px;
+  }
+  .msg{
+    font-style:italic;font-size:clamp(1.3rem,3.4vw,1.9rem);margin-bottom:.4rem;
+  }
+  .sub{font-size:1.05rem;opacity:.85;max-width:440px;margin:0 auto 2rem}
+  .link{
+    display:inline-block;padding:.85rem 2rem;border:2px solid var(--ink);
+    border-radius:999px;background:var(--ink);color:#fff;font-weight:600;
+    text-decoration:none;transition:background .2s,color .2s,transform .15s;
+  }
+  .link:hover{background:transparent;color:var(--ink);transform:translateY(-2px)}
+  @media (max-width:480px){
+    .logo{width:68px;height:68px}
+  }
+  @media (prefers-reduced-motion: reduce){
+    *{transition:none!important}
+  }
+</style>
+</head>
+<body>
+
+<span class="sparkle" style="top:8%;left:7%;font-size:22px">✦</span>
+<span class="sparkle" style="top:16%;right:9%;font-size:16px">✧</span>
+<span class="sparkle" style="bottom:14%;left:12%;font-size:15px">✦</span>
+<span class="sparkle" style="bottom:10%;right:13%;font-size:18px">✦</span>
+
+<div class="wrap">
+  <img class="logo" src="logo.webp" alt="Логотип MNails.Saratov" width="84" height="84">
+  <p class="brand">MNails.Saratov</p>
+  <p class="code" aria-hidden="true">404</p>
+  <p class="msg">Такой страницы нет</p>
+  <p class="sub">Похоже, ссылка неверная или страница была удалена. Вернитесь на главную — там вас ждут прайс и записи.</p>
+  <a class="link" href="index.html">На главную</a>
+</div>
+
+</body>
+</html>
